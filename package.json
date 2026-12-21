@@ -279,6 +279,9 @@
     "arm"
   ],
   "heroku-run-build-script": true,
+  "overrides": {
+    "vm2@<3.12.2": "3.12.2"
+  },
   "standard": {
     "global": [
       "angular",
